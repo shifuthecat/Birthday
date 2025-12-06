@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Isha! 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./assets/music/background.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="correctSound">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="finalMusic">
+        <!-- We'll use a romantic instrumental or you can add Can't Help Falling in Love -->
+        <source src="./assets/music/Finale.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- INTRO SCREEN -->
+    <section class="screen active" id="introScreen">
+        <div class="intro-content">
+            <div class="heart-lock">
+                <div class="big-heart">
+                    <span class="lock-icon">🔒</span>
+                </div>
+            </div>
+            <h1 class="intro-title">Happy Birthday, baby ❤️</h1>
+            <p class="intro-subtitle">My sweetheart, My honey, My love</p>
+            <p class="intro-text">
+                I've locked away some special words for you<br>
+                And only someone who truly knows our special story can unlock it.
+            </p>
+            <p class="intro-text small">
+                Answer these 5 questions about us, each will come with a surprise, and you will discover what's inside my heart [YOU].
+            </p>
+            <button class="btn-start" onclick="startGame()">
+                <span>Unlock My Heart</span>
+                <span class="btn-icon">💝</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section class="screen" id="gameScreen">
+        <!-- Progress Hearts -->
+        <div class="progress-container">
+            <div class="progress-hearts">
+                <div class="progress-heart" id="heart1">💔</div>
+                <div class="progress-heart" id="heart2">💔</div>
+                <div class="progress-heart" id="heart3">💔</div>
+                <div class="progress-heart" id="heart4">💔</div>
+                <div class="progress-heart" id="heart5">💔</div>
+            </div>
+            <p class="progress-text">Collect all 5 pieces of my heart</p>
+        </div>
+
+        <!-- Question Container -->
+        <div class="question-container" id="questionContainer">
+            <div class="question-number" id="questionNumber">Question 1 of 5</div>
+            <h2 class="question-text" id="questionText"></h2>
+            <div class="options-container" id="optionsContainer"></div>
+            <div class="hint-container" id="hintContainer">
+                <button class="hint-btn" onclick="showHint()">Need a hint? 💭</button>
+                <p class="hint-text" id="hintText"></p>
+            </div>
+        </div>
+
+        <!-- Memory Reveal (shows after correct answer) -->
+        <div class="memory-reveal" id="memoryReveal">
+            <div class="memory-card">
+                <div class="memory-heart">💖</div>
+                <h3 class="memory-title" id="memoryTitle"></h3>
+                <p class="memory-text" id="memoryText"></p>
+                <button class="btn-continue" onclick="nextQuestion()">Continue 💕</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL SCREEN -->
+    <section class="screen" id="finalScreen">
+        <div class="final-container">
+            <!-- Animated Full Heart -->
+            <div class="final-heart-container" id="finalHeartContainer">
+                <div class="final-heart">
+                    <span>❤️</span>
+                </div>
+                <p class="unlock-text">You unlocked my heart!</p>
+            </div>
+
+            <!-- The Letter -->
+            <div class="letter-container" id="letterContainer">
+                <div class="letter">
+                    <div class="letter-header">
+                        <span class="letter-decoration">✨</span>
+                        <h2>To My girl, the sweetest and most lovely ❤️</h2>
+                        <span class="letter-decoration">✨</span>
+                    </div>
+                    <div class="letter-date">On your special day</div>
+                    <div class="letter-body" id="letterBody">
+                        <!-- YOUR HEARTFELT PARAGRAPH GOES HERE -->
+                        <p> Just as the song goes - like a river flows, surely to the sea, darling, so it goes, some things, you know, are meant to be ❤️, this journey of six beautiful months was written in the stars, and in the most beautiful ones for sure, because the days have surely felt like they were lit with the brightest stars, every second ❤️ 
+These days were filled with joy, some sadness, some struggles, and a lot of sweetness for sure, and there was none where I did not feel lucky to have you ❤️ you are my treasure, for which numbers are less to measure, a priceless one ❤️
+You are my first sunshine of the day, my last moonlight of the night, and the constant light in my world that outshines every star out there ❤️ You have become my comfort zone, my peace, my source of some unmatched happiness, and my only source of the extraordinary love you hold inside you ❤️
+You are one of a kind, precious, and a special girl,❤️ most importantly though, you are my girl ❤️
+What is it that I don't love about you? It's your loyalty and your efforts that you put in for your loved ones that take my heart out of my body straight to your hands ❤️ 
+You are not just special and precious on your own, but you are special and precious to me, more than any treasure ever is to any pirate ❤️ You are my first experience of many beautiful moments, you have taught me how to care, be kind, be sweet, and most of all, to unconditionally love ❤️ 
+I wish everyday that you get the best in life, and hope that all the goodness you deserve reaches you ❤️ you deserve every bit of it, you may not see it that way and that's you adorable humbleness in a way, but my baby you deserve the best ❤️ a beautiful and pure heart like you deserves the the sweetest and purest love, care, and affection ❤️
+I pray, I manifest, and I hope once again on this special occasion that all the good that there is reaches you, and you live a peaceful, happy, and long life, a life one could write novels on ❤️
+Happy birthday, my baby ❤️ my gentle flower ❤️ my perfect moon ❤️ my one and only girl ❤️ my sweetest dream ❤️ my most beautiful thought ❤️ my love ❤️ 
+I am here for you ❤️ as always, in your struggles, happiness, sadness, and every other moment ❤️</p>
+                    </div>
+                    <div class="letter-signature">
+                        <p>Yours,</p>
+                        <p class="signature">Your Big Baby Bear 🐻</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Message -->
+            <div class="final-message" id="finalMessage">
+                <p class="final-quote">"I can't help falling in love with you"</p>
+                <p class="final-wish">Happy Birthday, Baby, Here's to many more beautifull midnights, hidden bathroom calls, magical Spotify jams, and mor-morni jokes. 🦚</p>
+                <p class="miss-you">And yes, I miss you more, and I love you more. Always. 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
